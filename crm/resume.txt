@@ -1,44 +1,44 @@
-Fusion : 101775 lignes au total, dont 90657 deja fichees (89 %)
-Source : data/base_askdata.csv + data/base_askdata_enrichi.csv (101775 lignes)
+Fusion : 102146 lignes au total, dont 90619 deja fichees (89 %)
+Source : data/base_askdata.csv + data/base_askdata_enrichi.csv (102146 lignes)
 
-CRM ecrit : crm/crm_askdata.csv  (101775 lignes, 81 colonnes, 128242 Ko)
-  crm/crm_askdata_comptabilite.csv  (9621 lignes, 12075 Ko)
-  crm/crm_askdata_conseil_gestion.csv  (29137 lignes, 37160 Ko)
-  crm/crm_askdata_conseil_it.csv  (6954 lignes, 8729 Ko)
-  crm/crm_askdata_data_etudes.csv  (2571 lignes, 3311 Ko)
-  crm/crm_askdata_ecommerce_negoce.csv  (16235 lignes, 20696 Ko)
-  crm/crm_askdata_finance_rh.csv  (7400 lignes, 9324 Ko)
-  crm/crm_askdata_immobilier.csv  (8383 lignes, 10271 Ko)
-  crm/crm_askdata_logistique.csv  (8425 lignes, 10581 Ko)
-  crm/crm_askdata_marketing_com.csv  (5038 lignes, 6268 Ko)
-  crm/crm_askdata_saas_web.csv  (8011 lignes, 9836 Ko)
+CRM ecrit : crm/crm_askdata.csv  (102146 lignes, 81 colonnes, 128707 Ko)
+  crm/crm_askdata_comptabilite.csv  (9646 lignes, 12106 Ko)
+  crm/crm_askdata_conseil_gestion.csv  (29266 lignes, 37326 Ko)
+  crm/crm_askdata_conseil_it.csv  (6976 lignes, 8756 Ko)
+  crm/crm_askdata_data_etudes.csv  (2584 lignes, 3328 Ko)
+  crm/crm_askdata_ecommerce_negoce.csv  (16293 lignes, 20766 Ko)
+  crm/crm_askdata_finance_rh.csv  (7417 lignes, 9346 Ko)
+  crm/crm_askdata_immobilier.csv  (8399 lignes, 10291 Ko)
+  crm/crm_askdata_logistique.csv  (8441 lignes, 10601 Ko)
+  crm/crm_askdata_marketing_com.csv  (5068 lignes, 6305 Ko)
+  crm/crm_askdata_saas_web.csv  (8056 lignes, 9890 Ko)
 
---- CRM : 101775 lignes ---
-  fichees            101775  (100.0%)
-  avec email           4686  (4.6%)
-  email verifie MX     4568
-  avec telephone       4739  (4.7%)
-  multi-sites         25445
-  tier A               1718
-  tier B              24124
-  tier C              75906
+--- CRM : 102146 lignes ---
+  fichees            102146  (100.0%)
+  avec email           4656  (4.6%)
+  email verifie MX     4538
+  avec telephone       4719  (4.6%)
+  multi-sites         25475
+  tier A               1707
+  tier B              24201
+  tier C              76211
   par verticale :
-    conseil_gestion   29137   (tier A : 640)
-    ecommerce_negoce  16235   (tier A : 191)
-    comptabilite       9621   (tier A : 77)
-    logistique         8425   (tier A : 54)
-    immobilier         8383   (tier A : 113)
-    saas_web           8011   (tier A : 205)
-    finance_rh         7400   (tier A : 90)
-    conseil_it         6954   (tier A : 203)
-    marketing_com      5038   (tier A : 89)
-    data_etudes        2571   (tier A : 56)
+    conseil_gestion   29266   (tier A : 637)
+    ecommerce_negoce  16293   (tier A : 189)
+    comptabilite       9646   (tier A : 76)
+    logistique         8441   (tier A : 54)
+    immobilier         8399   (tier A : 111)
+    saas_web           8056   (tier A : 203)
+    finance_rh         7417   (tier A : 90)
+    conseil_it         6976   (tier A : 202)
+    marketing_com      5068   (tier A : 89)
+    data_etudes        2584   (tier A : 56)
   suivi commercial :
-    a contacter    101775
+    a contacter    102146
 
 Statuts autorises   : a contacter | contacte | relance | interesse | rdv | client | refuse | injoignable | hors cible
 Canaux autorises    : email | telephone | linkedin | courrier | visite
 Produits autorises  : POC | Abonnement | Deploiement | Formation
 Livraison autorisee : a faire | en cours | livre
 commission = montant_encaisse x 40%, sauf formation (0 %). Recalculee a chaque export.
-Genere le 30/11/2026
+Genere le 07/12/2026

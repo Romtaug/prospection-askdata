@@ -13,6 +13,8 @@ import unicodedata
 
 import yaml
 
+import naf25
+
 USER_AGENT = "prospection-askdata/2.0 (base B2B AskData; +voir mentions legales)"
 
 # Colonnes de la base brute produite par sirene_api.py.
@@ -67,7 +69,7 @@ def naf_label(code):
     c = str(code).upper().replace(".", "")
     if len(c) >= 5:
         c = f"{c[:2]}.{c[2:5]}"
-    return NAF_LABELS.get(c, "")
+    return NAF_LABELS.get(c, "") or naf25.libelle(c)
 
 
 def load_config(path="config.yml"):
@@ -81,6 +83,9 @@ def naf_type_map(cfg):
     for typ, codes in (cfg.get("naf") or {}).items():
         for code in codes:
             m[code.replace(".", "").upper()] = typ
+    for typ, codes in naf25.convertir(cfg).items():      # memes metiers en NAF 2025
+        for code in codes:
+            m.setdefault(code.replace(".", "").upper(), typ)
     return m
 
 
